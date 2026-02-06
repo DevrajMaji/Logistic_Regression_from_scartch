@@ -50,4 +50,3 @@ Logistic_Regression_from_scartch/
 ├── requirements.txt
 ├── setup.py
 └── venv/
-
